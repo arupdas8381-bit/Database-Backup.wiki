@@ -37,3 +37,35 @@
                              * connect target
 <img width="1290" height="312" alt="image" src="https://github.com/user-attachments/assets/186ef157-50b4-4e5f-a297-6ec100bb5fa5" />
 <img width="1181" height="395" alt="image" src="https://github.com/user-attachments/assets/fec617a4-29c2-4371-a5d8-d268b7902750" />
+***
+
+### Take full backup from 'RMAN'
+#### command- 
+             * RMAN> backup database plus archivelog; 
+<img width="1911" height="657" alt="image" src="https://github.com/user-attachments/assets/d4396cf9-fd04-41e4-a5ab-cc8a019ef51a" />
+<img width="1912" height="847" alt="image" src="https://github.com/user-attachments/assets/f4269e9f-0fed-42b9-bdba-42b3ce6142aa" />
+***
+
+### To check if any backup happened or not
+#### command- 
+              * RMAN> list backup;
+<img width="1917" height="811" alt="image" src="https://github.com/user-attachments/assets/39c7b9a0-4b33-4ebd-8c7a-3df7fbd44a6c" />
+<img width="1911" height="807" alt="image" src="https://github.com/user-attachments/assets/ef2971bf-ca1d-4444-ba49-6b053490cee2" />
+***
+
+### Also you can check through the directry
+#### command- 
+             * $ cd /u01/app/oracle/fast_recovery_area/PROD
+             * $ ll
+             * $ cd autobackup
+             * or
+             * $ cd backupset
+<img width="1170" height="615" alt="image" src="https://github.com/user-attachments/assets/ec4f787d-2c53-4753-9335-a186c4dbb843" />
+***
+
+### 6. Clear Backup
+#### command- 
+             * RMAN> delete backup;
+<img width="1906" height="472" alt="image" src="https://github.com/user-attachments/assets/3b50365b-f878-4010-9326-1cd35dadd627" />
+<img width="1906" height="537" alt="image" src="https://github.com/user-attachments/assets/9353b4d5-9d4c-4f6b-bfbc-4c36dba293b4" />
+
