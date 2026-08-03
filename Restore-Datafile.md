@@ -55,3 +55,5 @@
 * RMAN> exit;
 <img width="1906" height="537" alt="image" src="https://github.com/user-attachments/assets/4e578f92-1af9-4013-9015-f90d29a28f14" />
 <img width="1110" height="535" alt="image" src="https://github.com/user-attachments/assets/2e470f68-67b0-48b8-9b20-f70190df7d24" />
+***
+
